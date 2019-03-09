@@ -83,7 +83,7 @@ $ sudo touch /etc/authbind/byport/23
 $ sudo chown cowrie:cowrie /etc/authbind/byport/23
 $ sudo chmod 770 /etc/authbind/byport/23
 ```
-Ubah konfigurasi pada AUTHBIND_ENABLED setting menjadi True pada /home/cowrie/cowrie/bin/cowrie.
+Ubah konfigurasi pada AUTHBIND_ENABLED setting menjadi yes pada /home/cowrie/cowrie/bin/cowrie.
 
 **Menajalnkan Sensor Cowrie**
 
