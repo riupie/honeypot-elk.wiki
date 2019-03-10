@@ -54,9 +54,13 @@ Installing setuptools, pip, wheel...done.
 ```
 **Konfigurasi File cowrie.cfg**
 
-File ini berada di direktori /home/cowrie/cowrie/cowrie.cfg. Adapun bagian yang perlu diubah sebagai berikut.
+File ini berada di direktori /home/cowrie/cowrie/cowrie.cfg. Adapun bagian yang perlu diubah sebagai berikut untuk mengubah listening port dari sensor cowrie.
 
 ```
+hostname=<<ubah>>
+.
+.
+.
 [telnet]
 enabled = true
 .
@@ -92,3 +96,21 @@ $ bin/cowrie start
 Activating virtualenv "cowrie-env"
 Starting cowrie with extra arguments [] ...
 ```
+
+### Tweaking
+Konfigurasi user:password dari SSH dan Telnet yang diemulasi.
+
+`nano /home/cowrie/cowrie/data/userdb.txt //ganti ke admin:x:admin123`
+
+Mengubah default dummy user.
+
+```
+nano /home/cowrie/cowrie/share/cowrie/fs.pickle -->ganti richard dengan admin
+nano /home/cowrie/cowrie/honeyfs/etc/passwd -->ganti richard dengan admin
+nano /home/cowrie/cowrie/honeyfs/etc/group -->ganti richard dengan admin
+nano /home/cowrie/cowrie/honeyfs/etc/shadow -->ganti richard dengan admin
+```
+
+Membuat direkotri untuk fake system.
+
+`/home/cowrie/cowrie/bin/fsctl /home/cowrie/cowrie/share/cowrie/fs.pickle`
