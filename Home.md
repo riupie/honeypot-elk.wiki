@@ -1,6 +1,6 @@
 # Instalasi Sensor Honeypot
 * [Sensor Cowrie](https://github.com/riupie/honeypot-elk/wiki/Instalasi-Senso-Cowrie)
-* Sensor Dionaea
+* [Sensor Dionaea] (https://github.com/riupie/honeypot-elk/wiki/Instalasi-Sensor-Dionaea)
 
 # Tunneling VPN UGM
 
